@@ -1,0 +1,19 @@
+{
+  "$comment": "Every visual asset shipped. ownerApproved=false until the owner signs off on the proposed identity.",
+  "generatedBy": "scripts/generate-brand.mjs",
+  "assets": [
+    { "path": "public/brand/milano-lockup-{on-dark,on-light,mono-espresso,mono-white}.svg", "type": "logo (proposed)", "source": "Original vector, this project; lettering = outlined Noto Serif + Lato", "license": "Project-owned artwork; fonts SIL OFL 1.1", "alt": "Milano Shoe Repair Service", "ownerApproved": false },
+    { "path": "public/brand/milano-lockup-descriptor-*.svg", "type": "logo with PASADENA / CALIFORNIA descriptor (proposed)", "source": "Original vector", "license": "Project-owned; fonts SIL OFL 1.1", "alt": "Milano Shoe Repair Service, Pasadena, California", "ownerApproved": false },
+    { "path": "public/brand/milano-wordmark-*.svg", "type": "wordmark (header)", "source": "Original vector", "license": "Project-owned; fonts SIL OFL 1.1", "alt": "Milano Shoe Repair Service", "ownerApproved": false },
+    { "path": "public/brand/milano-monogram-{brass,saddle,espresso,white}.svg", "type": "monogram", "source": "Original vector", "license": "Project-owned", "alt": "decorative (aria-hidden)", "ownerApproved": false },
+    { "path": "app/icon.svg, app/favicon.ico, app/apple-icon.png, public/icons/{icon,maskable}-{192,512}.png", "type": "favicon / PWA icons", "source": "Generated from monogram", "license": "Project-owned", "alt": "n/a (icons)", "ownerApproved": false },
+    { "path": "public/images/og-{en,es,zh-CN}.png", "type": "Open Graph share image (1200x630)", "source": "Generated: wordmark, localized headline, shoe illustration", "license": "Project-owned; fonts SIL OFL 1.1 (Noto Serif, Noto Serif SC, Noto Sans SC, Lato)", "alt": "messages meta.ogAlt (localized)", "ownerApproved": false },
+    { "path": "components/brand/art-paths.json → ShoeArt, ServiceArt (inline SVG)", "type": "illustrations", "source": "Original vector; illustrative only, not Milano's work or premises", "license": "Project-owned", "alt": "decorative (aria-hidden)", "ownerApproved": false }
+  ],
+  "photography": [],
+  "beforeAfterPairs": [],
+  "notes": [
+    "No photographs are used. Add shop/customer photos only with releases, recording source, license, alt text (all 3 locales) and ownerApproved=true.",
+    "Never hotlink Yelp or competitor images. Licensed stock may only be used as clearly illustrative, never as results or premises."
+  ]
+}

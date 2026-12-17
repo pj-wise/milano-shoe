@@ -1,0 +1,11 @@
+{
+  "$comment": "Canonical Milano design tokens (proposed identity, Dec 2026). Do not change without documented owner approval. Mirrored in app/globals.css @theme; tests/unit/tokens.test.ts enforces parity.",
+  "color": {"espresso":"#241B17","saddle":"#75462F","brass":"#B69A65","parchment":"#F5EFE4","olive":"#444C3B","white":"#FFFFFF","muted":"#6B6259","error":"#A02F28","success":"#35634A","warning":"#83521C"},
+  "type": {"display":"Noto Serif","body":"Lato","zhDisplay":"Noto Serif SC","zhBody":"Noto Sans SC","displayWeight":400,"bodyWeight":400,"strongWeight":700,"heroDesktop":"72px/1.06/-0.025em","heroMobile":"44px/1.12/-0.02em","h2":"42px/1.15/-0.015em","h3":"26px/1.25/0em","bodySize":"17px/1.65/0em","small":"14px/1.5/0em","eyebrow":"12px/1.4/0.14em"},
+  "space":[4,8,12,16,24,32,48,64,96,128],
+  "breakpoints":{"sm":640,"md":768,"lg":1024,"xl":1440,"wide":1920},
+  "layout":{"maxWidth":1440,"columnsMobile":4,"columnsTablet":8,"columnsDesktop":12,"gutterMobile":20,"gutterTablet":32,"gutterDesktop":64,"gridGap":24},
+  "radius":{"control":2,"panel":4,"pill":999},
+  "shadow":"0 8px 24px rgba(36,27,23,.12)",
+  "motion":{"micro":160,"reveal":480,"hero":720,"page":280,"ease":[0.22,1,0.36,1],"revealDistance":16}
+}

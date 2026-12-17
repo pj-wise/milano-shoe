@@ -1,0 +1,15 @@
+{
+  "$comment": "Original vector artwork (proposed identity). Illustrative only; not a depiction of Milano's work or premises.",
+  "monogram": {
+    "viewBox": "0 0 100 80",
+    "strokes": ["M10 76 V6 L50 58 L90 6 V76", "M2 76 H18", "M82 76 H98"],
+    "capHeight": 70
+  },
+  "shoe": {
+    "viewBox": "0 0 520 220",
+    "upper": "M12 160C10 141 58 126 140 118C202 112 238 101 262 78C284 42 302 20 332 18C362 16 382 40 396 70C411 101 442 112 506 116V166C401 171 202 173 32 169C17 168 12 166 12 160Z",
+    "sole": "M18 168L32 202H402L414 190H506V166C401 173 200 175 18 168Z",
+    "stitch": "M34 156C150 161 352 163 494 150",
+    "laces": ["M292 72L344 88", "M306 64L356 80", "M320 57L366 72", "M336 52L376 63"]
+  }
+}

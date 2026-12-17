@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "siteName": "Milano Shoe Repair Service",
+    "home": {
+      "title": "Milano Shoe Repair Service — Reparación de calzado en Pasadena, CA",
+      "description": "Taller de reparación de calzado en 728 E Green St, Pasadena. Llame al (626) 449-9905 para hablar sobre la reparación de los zapatos y artículos de piel que más quiere."
+    },
+    "services": {
+      "title": "Servicios de reparación — Calzado, piel y maletas | Milano, Pasadena",
+      "description": "Zapatos y botas, artículos de piel, maletas y cierres: lo que los directorios públicos indican sobre Milano Shoe Repair Service y qué preguntar al llamar."
+    },
+    "service": {
+      "title": "{name}: reparación en Pasadena | Milano Shoe Repair Service",
+      "description": "{summary} Llame al (626) 449-9905 o visítenos en 728 E Green St, Pasadena."
+    },
+    "about": {
+      "title": "El oficio — Milano Shoe Repair Service, Pasadena",
+      "description": "Por qué vale la pena reparar y cómo Milano Shoe Repair Service cuida el calzado y los artículos de piel que le traen."
+    },
+    "visit": {
+      "title": "Visítenos — Milano Shoe Repair Service, 728 E Green St, Pasadena",
+      "description": "Dirección, teléfono y cómo llegar a Milano Shoe Repair Service en Pasadena. Llame al (626) 449-9905 para confirmar el horario de hoy."
+    },
+    "privacy": {
+      "title": "Privacidad — Milano Shoe Repair Service",
+      "description": "Qué datos recopila este sitio web y cuáles no."
+    },
+    "offline": {
+      "title": "Sin conexión — Milano Shoe Repair Service"
+    },
+    "notFound": {
+      "title": "Página no encontrada — Milano Shoe Repair Service"
+    },
+    "ogAlt": "Milano Shoe Repair Service, Pasadena. Las cosas bellas merecen una segunda vida."
+  },
+  "a11y": {
+    "skipLink": "Saltar al contenido principal",
+    "mainNav": "Principal",
+    "footerNav": "Pie de página",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menu": "Menú",
+    "breadcrumb": "Ruta de navegación",
+    "newTab": "(se abre en una pestaña nueva)",
+    "brandHome": "Milano Shoe Repair Service, inicio",
+    "quickContact": "Contacto rápido"
+  },
+  "lang": {
+    "button": "Idioma",
+    "menuLabel": "Elija un idioma",
+    "current": "idioma actual"
+  },
+  "topStrip": {
+    "location": "Pasadena, California"
+  },
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "craft": "Oficio",
+    "visit": "Visítenos",
+    "privacy": "Privacidad"
+  },
+  "cta": {
+    "call": "Llamar al taller",
+    "callShort": "Llamar",
+    "directions": "Cómo llegar",
+    "directionsShort": "Cómo llegar",
+    "ask": "Consultar una reparación",
+    "explore": "Ver servicios",
+    "viewService": "Sobre {name}"
+  },
+  "hero": {
+    "eyebrow": "Pasadena / California",
+    "title": "Las cosas bellas merecen una segunda vida.",
+    "lead": "Reparaciones cuidadosas. Oficio de siempre. Renueve los zapatos y artículos de piel que más quiere.",
+    "note": "Un taller de reparación de barrio en East Green Street."
+  },
+  "servicesIndex": {
+    "eyebrow": "Servicios",
+    "title": "En qué trabaja el taller",
+    "intro": "La reparación de calzado es el corazón del taller. Los directorios públicos también mencionan botas, artículos de piel, maletas, cierres y teñido. Cada pieza es distinta, así que llame para confirmar que pueden atender la suya.",
+    "listedNote": "Según directorios públicos. Llame para confirmar."
+  },
+  "services": {
+    "shoes-boots": {
+      "name": "Zapatos y botas",
+      "summary": "La reparación de calzado es el servicio principal de Milano. Los directorios públicos también mencionan botas y teñido.",
+      "intro": "Zapatos de diario, de vestir y botas que lo han acompañado por mucho tiempo. Tráigalos o llame antes para describir lo que necesitan.",
+      "considerations": [
+        "Indique dónde se nota el desgaste: tacones, suelas, punteras o costuras.",
+        "Mencione el material: piel lisa, gamuza, tela o sintético.",
+        "Si el par tiene valor sentimental o un acabado delicado, dígalo desde el principio."
+      ],
+      "bring": [
+        "Los dos zapatos del par, aunque solo uno necesite arreglo.",
+        "Cualquier pieza suelta, como una tapa de tacón o un adorno desprendido.",
+        "Una nota con lo que le gustaría hacer, si le resulta útil."
+      ]
+    },
+    "leather-goods": {
+      "name": "Artículos de piel",
+      "summary": "Los directorios públicos mencionan bolsos, portafolios y arreglos de piel y gamuza.",
+      "intro": "El bolso de todos los días, el portafolios que ha ido a cada reunión. Describa la pieza y pregunte qué se puede hacer.",
+      "considerations": [
+        "Describa el material (piel o gamuza) y el forro.",
+        "Señale costuras sueltas, bordes gastados, correas, asas o herrajes.",
+        "Vacíe bolsillos y compartimentos antes de traerlo."
+      ],
+      "bring": [
+        "La pieza, vacía.",
+        "Correas, hebillas o herrajes que se hayan desprendido.",
+        "Piezas que combinen, si quiere comparar el acabado."
+      ]
+    },
+    "luggage-zippers": {
+      "name": "Maletas y cierres",
+      "summary": "Los directorios públicos mencionan reparación de maletas y de cierres.",
+      "intro": "Los cierres fallan en el peor momento. Traiga la pieza o llame para preguntar si el taller puede encargarse.",
+      "considerations": [
+        "Indique si el problema está en el tirador, el carro, los dientes o la cinta de tela.",
+        "Si su maleta tiene garantía del fabricante, quizá convenga revisarla primero.",
+        "Si llama antes, mencione el tamaño de la pieza."
+      ],
+      "bring": [
+        "La pieza misma; los cierres se revisan mejor en mano.",
+        "Los tiradores o piezas rotas que conserve."
+      ]
+    },
+    "care-finishing": {
+      "name": "Cuidado y acabado",
+      "summary": "Categoría propuesta, aún sin confirmar por el propietario.",
+      "intro": "",
+      "considerations": [],
+      "bring": []
+    },
+    "items": {
+      "shoeRepair": "Reparación de calzado",
+      "boots": "Botas",
+      "dyeing": "Teñido",
+      "handbags": "Bolsos",
+      "briefcases": "Portafolios",
+      "leatherSuede": "Arreglos de piel y gamuza",
+      "luggage": "Maletas",
+      "zippers": "Reparación de cierres",
+      "soleHeel": "Suelas y tacones",
+      "conditioning": "Hidratación y lustrado"
+    },
+    "status": {
+      "corroborated": "Servicio principal",
+      "listed": "Según directorios. Llame para confirmar",
+      "proposed": "Propuesto"
+    }
+  },
+  "serviceDetail": {
+    "eyebrow": "Servicio {number}",
+    "scopeTitle": "Lo que mencionan los directorios públicos",
+    "scopeNote": "Esta información proviene de directorios públicos. Los servicios pueden cambiar; confirme por teléfono antes de ir.",
+    "considerTitle": "Qué mencionar",
+    "bringTitle": "Qué traer",
+    "faqTitle": "Preguntas sobre cómo contactar al taller",
+    "noPricing": "Este sitio no publica precios ni plazos de entrega. El taller le informará directamente.",
+    "otherServices": "Otros servicios",
+    "faq": [
+      {
+        "q": "¿Me pueden dar un precio por teléfono?",
+        "a": "El costo depende de la pieza y del trabajo. Llame para preguntar cómo hacen los presupuestos; algunas reparaciones hay que verlas en persona."
+      },
+      {
+        "q": "¿Cuánto tarda una reparación?",
+        "a": "Depende de la pieza y de la carga de trabajo del taller. Pregunte al dejar su artículo."
+      },
+      {
+        "q": "¿Necesito cita?",
+        "a": "Llame antes para confirmar el horario y preguntar cuál es el mejor momento para traer su pieza."
+      }
+    ]
+  },
+  "selector": {
+    "eyebrow": "Guía de reparación",
+    "title": "¿Qué necesita atención?",
+    "intro": "Elija su artículo y lo que ha notado. Le sugeriremos algunas preguntas útiles para cuando llame o visite el taller.",
+    "itemLegend": "Su artículo",
+    "issueLegend": "Lo que ha notado",
+    "items": {
+      "shoes": "Zapatos",
+      "boots": "Botas",
+      "handbag": "Bolso",
+      "briefcase": "Portafolios",
+      "luggage": "Maleta",
+      "other": "Otra cosa"
+    },
+    "issues": {
+      "soles": "Suelas o tacones gastados",
+      "stitching": "Costuras sueltas",
+      "zipper": "Problemas con el cierre",
+      "color": "Raspones, decoloración o color",
+      "hardware": "Correas, asas o herrajes",
+      "unsure": "No estoy seguro"
+    },
+    "resultTitle": "Preguntas para el taller",
+    "placeholder": "Elija un artículo y un problema para ver preguntas sugeridas.",
+    "disclaimer": "Esta guía no diagnostica, no cotiza ni promete reparaciones. Solo el taller puede decirle qué es posible después de ver la pieza.",
+    "related": "Servicio relacionado: {name}",
+    "questions": {
+      "issue": {
+        "soles": "¿La suela o el tacón están perforados o solo gastados? Pregunte qué opciones convienen según la construcción de su zapato.",
+        "stitching": "Pregunte si se puede reparar la costura y qué tan parecida quedará a la original.",
+        "zipper": "Pregunte si el cierre necesita un tirador o carro nuevo, o un reemplazo completo.",
+        "zipperItem": "Mencione dónde está el cierre. El trabajo en una bota, un bolso o una chaqueta puede variar.",
+        "color": "Pregunte qué se puede hacer con raspones, decoloración o color. Los directorios mencionan teñido; confirme si lo ofrecen para su material.",
+        "hardware": "Pregunte si se pueden reparar o reemplazar correas, asas, hebillas u otros herrajes.",
+        "unsure": "Describa lo que ha notado y pregunte qué le sugieren después de verlo."
+      },
+      "item": {
+        "other": "Antes de ir, pregunte si el taller trabaja con este tipo de artículo."
+      },
+      "general": {
+        "bring": "Pregunte qué traer: piezas sueltas o los dos zapatos del par.",
+        "timing": "Pregunte por los plazos antes de dejar la pieza.",
+        "cost": "Pregunte cómo hacen los presupuestos."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Cómo funciona",
+    "title": "De gastado a digno de conservar",
+    "note": "Una forma sugerida de empezar. El taller le confirmará cómo maneja cada reparación.",
+    "steps": [
+      {
+        "title": "Tráigalo o llame",
+        "body": "Traiga su artículo a 728 E Green St, o llame antes para describirlo."
+      },
+      {
+        "title": "Hablen de las opciones",
+        "body": "Converse con el taller sobre lo que es posible, incluidos plazos y costo."
+      },
+      {
+        "title": "Acuerden la entrega",
+        "body": "Acuerden cuándo pasar a recoger su artículo."
+      }
+    ]
+  },
+  "band": {
+    "title": "¿Vale la pena conservarlo? Hablemos.",
+    "body": "Una llamada rápida es la forma más fácil de saber qué se puede hacer con sus zapatos, bolso o maleta."
+  },
+  "visit": {
+    "eyebrow": "Visítenos",
+    "title": "Visite el taller",
+    "address": "Dirección",
+    "phone": "Teléfono",
+    "hours": "Horario",
+    "hoursUnconfirmed": "Llame para confirmar el horario de hoy",
+    "hoursNote": "Los directorios públicos no coinciden en el horario, así que no lo mostraremos hasta que el taller lo confirme. Todos indican que cierra los domingos.",
+    "hoursVerified": "Confirmado por el taller el {date}",
+    "closed": "Cerrado",
+    "days": {
+      "mo": "Lunes",
+      "tu": "Martes",
+      "we": "Miércoles",
+      "th": "Jueves",
+      "fr": "Viernes",
+      "sa": "Sábado",
+      "su": "Domingo"
+    },
+    "yelp": "Milano en Yelp",
+    "mapNote": "Las indicaciones se abren en Google Maps."
+  },
+  "visitPage": {
+    "title": "Visítenos y contacto",
+    "intro": "Milano Shoe Repair Service está en East Green Street, en Pasadena. La forma más rápida de comunicarse con el taller es por teléfono.",
+    "beforeTitle": "Antes de ir",
+    "before": [
+      "Llame para confirmar que el taller está abierto.",
+      "Traiga la pieza y cualquier parte suelta.",
+      "Pregunte por los plazos y la entrega al dejarla."
+    ],
+    "noEmail": "El taller no publica una dirección de correo electrónico. Por favor, llame."
+  },
+  "about": {
+    "eyebrow": "El oficio",
+    "title": "El arte de conservar.",
+    "lead": "Los buenos zapatos y artículos de piel están hechos para usarse y para conservarse. Repararlos es lo que hace que sigan con usted.",
+    "values": [
+      {
+        "title": "Reparar antes que reemplazar",
+        "body": "Un tacón gastado o un cierre que falla no tienen por qué ser el final de algo que quiere. Reparar es una alternativa sensata a empezar de cero."
+      },
+      {
+        "title": "Hablar claro",
+        "body": "Sin tecnicismos y sin presiones. Traiga su pieza, cuente lo que ha notado y hablen de lo que es posible."
+      },
+      {
+        "title": "Un taller de barrio",
+        "body": "Milano es un taller de reparación local en 728 E Green St, Pasadena, para vecinos, quienes trabajan en la zona y cualquiera con un par que valga la pena salvar."
+      }
+    ],
+    "closing": "La mejor forma de saber qué es posible es llamar o pasar por el taller."
+  },
+  "privacy": {
+    "title": "Privacidad",
+    "updated": "Última actualización: {date}",
+    "sections": [
+      {
+        "title": "Qué recopila este sitio",
+        "body": "Este sitio web no tiene formularios, cuentas ni boletín, y no le pide su nombre, correo ni fotos. No usa rastreadores de publicidad ni de analítica."
+      },
+      {
+        "title": "Cookie de idioma",
+        "body": "Cuando elige un idioma, el sitio guarda una cookie (NEXT_LOCALE) para mostrarle el mismo idioma la próxima vez. Solo contiene el código del idioma y vence al cabo de un año."
+      },
+      {
+        "title": "Copia sin conexión",
+        "body": "Si su navegador lo permite, el sitio guarda una copia de sus páginas y datos de contacto en su dispositivo para que funcionen sin conexión. Puede borrarla en la configuración del sitio de su navegador."
+      },
+      {
+        "title": "Registros del servidor",
+        "body": "Como la mayoría de los sitios web, el proveedor de alojamiento puede conservar registros técnicos estándar (como la dirección IP, el tipo de navegador y la página solicitada) por seguridad y fiabilidad."
+      },
+      {
+        "title": "Enlaces a otros servicios",
+        "body": "Las llamadas al taller pasan por su compañía telefónica. Las indicaciones se abren en Google Maps y el enlace de reseñas abre Yelp; esos servicios tienen sus propias políticas de privacidad."
+      },
+      {
+        "title": "Preguntas",
+        "body": "Si tiene preguntas sobre este sitio, llame al taller al (626) 449-9905."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Reparaciones cuidadosas. Oficio de siempre.",
+    "contact": "Contacto",
+    "explore": "Explorar",
+    "elsewhere": "En otros sitios",
+    "language": "Idioma",
+    "concept": "Propuesta de sitio web. La identidad, los textos y las traducciones están pendientes de aprobación del propietario.",
+    "rights": "© {year} Milano Shoe Repair Service"
+  },
+  "offline": {
+    "eyebrow": "Sin conexión",
+    "title": "No tiene conexión en este momento.",
+    "body": "Esta página no se pudo cargar sin conexión. Los datos de contacto del taller están guardados en su dispositivo:",
+    "callNote": "Las llamadas usan su teléfono, así que podrían funcionar.",
+    "directionsNote": "Para ver cómo llegar se necesita conexión a internet.",
+    "retry": "Reintentar"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "No encontramos esa página.",
+    "body": "Es posible que el enlace sea antiguo o tenga un error. Estas páginas pueden ayudarle:"
+  },
+  "error": {
+    "title": "Algo salió mal.",
+    "body": "Inténtelo de nuevo. Si sigue ocurriendo, llame directamente al taller.",
+    "retry": "Reintentar"
+  },
+  "gallery": {
+    "eyebrow": "Antes y después",
+    "title": "Reparaciones reales, compartidas con permiso",
+    "before": "Antes",
+    "after": "Después",
+    "slider": "Comparación: arrastre o use las flechas para ver el antes y el después",
+    "showSideBySide": "Ver lado a lado",
+    "showSlider": "Ver control deslizante"
+  },
+  "pwa": {
+    "update": "Hay una nueva versión de este sitio.",
+    "reload": "Actualizar"
+  }
+}

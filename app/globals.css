@@ -1,0 +1,328 @@
+@import "tailwindcss";
+
+/*
+ * Milano design tokens — mirrors design-tokens.json (canonical).
+ * tests/unit/tokens.test.ts fails if these drift.
+ */
+@theme {
+  --color-*: initial;
+  --color-espresso: #241B17;
+  --color-saddle: #75462F;
+  --color-brass: #B69A65;
+  --color-parchment: #F5EFE4;
+  --color-olive: #444C3B;
+  --color-white: #FFFFFF;
+  --color-muted: #6B6259;
+  --color-error: #A02F28;
+  --color-success: #35634A;
+  --color-warning: #83521C;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --breakpoint-*: initial;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+  --breakpoint-wide: 1920px;
+
+  --radius-control: 2px;
+  --radius-panel: 4px;
+  --radius-pill: 999px;
+
+  --shadow-raised: 0 8px 24px rgba(36,27,23,.12);
+
+  --font-display: var(--font-noto-serif), "Noto Serif", Georgia, serif;
+  --font-body: var(--font-lato), "Lato", system-ui, sans-serif;
+
+  --ease-craft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 160ms;
+  --duration-reveal: 480ms;
+  --duration-hero: 720ms;
+  --duration-page: 280ms;
+
+  --container-site: 1440px;
+}
+
+:root {
+  --gutter: 20px;
+  --grid-gap: 24px;
+  --reveal-distance: 16px;
+  --sticky-bar-h: 0px;
+  color-scheme: light;
+}
+@media (min-width: 768px) {
+  :root { --gutter: 32px; }
+}
+@media (min-width: 1024px) {
+  :root { --gutter: 64px; }
+}
+
+/* Chinese: CJK families, no Latin tracking or forced uppercase, 1.75 body leading. */
+:lang(zh-CN) {
+  --font-display: var(--font-noto-serif), var(--font-noto-serif-sc), "Noto Serif SC", serif;
+  --font-body: var(--font-lato), var(--font-noto-sans-sc), "Noto Sans SC", sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background: var(--color-parchment);
+  }
+  body {
+    margin: 0;
+    background: var(--color-parchment);
+    color: var(--color-espresso);
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: var(--sticky-bar-h);
+  }
+  :lang(zh-CN) body,
+  body:lang(zh-CN) {
+    line-height: 1.75;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-wrap: balance;
+    margin: 0;
+  }
+  p { text-wrap: pretty; margin: 0; }
+  strong, b { font-weight: 700; }
+  a { color: inherit; }
+  img, svg { max-width: 100%; }
+  ::selection { background: var(--color-saddle); color: var(--color-white); }
+
+  /* Focus: 2px espresso on light, brass on dark, 3px offset. */
+  :focus-visible {
+    outline: 2px solid var(--color-espresso);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-brass);
+  }
+  [hidden] { display: none !important; }
+}
+
+@layer components {
+  /* Content capped at 1440, backgrounds full bleed. */
+  .site-container {
+    width: 100%;
+    max-width: calc(var(--container-site) + 2 * var(--gutter));
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+    box-sizing: border-box;
+  }
+  .site-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  @media (min-width: 768px) {
+    .site-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1024px) {
+    .site-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  }
+
+  /* Type scale */
+  .t-hero {
+    font-family: var(--font-display);
+    font-size: 44px;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  @media (min-width: 1024px) {
+    .t-hero { font-size: 72px; line-height: 1.06; letter-spacing: -0.025em; }
+  }
+  .t-h2 {
+    font-family: var(--font-display);
+    font-size: 32px;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+  @media (min-width: 768px) {
+    .t-h2 { font-size: 42px; }
+  }
+  .t-h3 {
+    font-family: var(--font-display);
+    font-size: 22px;
+    line-height: 1.25;
+  }
+  @media (min-width: 768px) {
+    .t-h3 { font-size: 26px; }
+  }
+  .t-body { font-size: 17px; line-height: 1.65; }
+  .t-lead { font-size: 19px; line-height: 1.6; }
+  .t-small { font-size: 14px; line-height: 1.5; }
+  .t-eyebrow {
+    font-family: var(--font-body);
+    font-size: 12px;
+    line-height: 1.4;
+    letter-spacing: 0.14em;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  :lang(zh-CN) .t-hero,
+  :lang(zh-CN) .t-h2,
+  :lang(zh-CN) .t-eyebrow {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  :lang(zh-CN) .t-hero { line-height: 1.3; }
+  /* Keep Chinese phrases intact: break at punctuation, fall back to anywhere only if a line would overflow. */
+  :lang(zh-CN) .t-hero,
+  :lang(zh-CN) .t-h2,
+  :lang(zh-CN) .t-h3 { word-break: keep-all; overflow-wrap: anywhere; }
+  :lang(zh-CN) .t-h2,
+  :lang(zh-CN) .t-h3 { line-height: 1.4; }
+  :lang(zh-CN) .t-eyebrow { font-size: 13px; }
+  :lang(zh-CN) .t-body,
+  :lang(zh-CN) .t-lead { line-height: 1.75; }
+
+  /* Buttons: 48px high, 2px radius, 24px padding. Never pills. */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    min-width: 44px;
+    padding: 0 24px;
+    border-radius: var(--radius-control);
+    border: 1px solid transparent;
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition:
+      background-color var(--duration-micro) var(--ease-craft),
+      color var(--duration-micro) var(--ease-craft),
+      border-color var(--duration-micro) var(--ease-craft),
+      transform var(--duration-micro) var(--ease-craft);
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--color-saddle); color: var(--color-white); }
+  .btn-primary:hover { background: color-mix(in srgb, var(--color-saddle) 85%, var(--color-espresso)); }
+  .btn-secondary { background: var(--color-olive); color: var(--color-white); }
+  .btn-secondary:hover { background: color-mix(in srgb, var(--color-olive) 80%, var(--color-espresso)); }
+  .btn-outline { border-color: var(--color-espresso); color: var(--color-espresso); background: transparent; }
+  .btn-outline:hover { background: var(--color-espresso); color: var(--color-parchment); }
+  .on-dark .btn-outline { border-color: var(--color-brass); color: var(--color-parchment); }
+  .on-dark .btn-outline:hover { background: var(--color-brass); color: var(--color-espresso); }
+  .btn-light { background: var(--color-parchment); color: var(--color-espresso); }
+  .btn-light:hover { background: var(--color-white); }
+
+  .link-underline {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+    transition: text-decoration-color var(--duration-micro) var(--ease-craft);
+  }
+  .link-underline:hover { text-decoration-thickness: 2px; }
+
+  /* Hairline rules: decorative only. */
+  .rule { border: 0; border-top: 1px solid rgb(117 70 47 / 0.24); margin: 0; }
+  .on-dark .rule { border-top-color: rgb(182 154 101 / 0.4); }
+
+  .skip-link {
+    position: absolute;
+    left: var(--gutter);
+    top: -100px;
+    z-index: 100;
+    background: var(--color-espresso);
+    color: var(--color-parchment);
+    padding: 12px 20px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .skip-link:focus { top: 12px; outline-color: var(--color-brass); }
+
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+}
+
+/* ---------- Motion (CSS only; content is visible without JS and without these) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* Hero art reveal: 720ms clip; the headline is never animated. */
+  .hero-art {
+    animation: hero-reveal var(--duration-hero) var(--ease-craft) both;
+  }
+  @keyframes hero-reveal {
+    from { clip-path: inset(0 0 0 100%); }
+    to { clip-path: inset(0 0 0 0); }
+  }
+  /* Stitch line draws along the welt. */
+  .stitch-draw {
+    stroke-dasharray: 1 7;
+    animation: stitch-in 1.2s var(--ease-craft) 0.3s both;
+  }
+  @keyframes stitch-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .stitch-rule path {
+    stroke-dasharray: 6 6;
+    animation: stitch-move 1.6s linear infinite paused;
+  }
+  .stitch-rule:hover path { animation-play-state: running; }
+  @keyframes stitch-move {
+    to { stroke-dashoffset: -24; }
+  }
+
+  /* Scroll reveal via scroll-driven animations where supported. Unsupported browsers show content as-is. */
+  @supports (animation-timeline: view()) {
+    .reveal > * {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+    .reveal > *:nth-child(2) { animation-range: entry 6% entry 46%; }
+    .reveal > *:nth-child(3) { animation-range: entry 12% entry 52%; }
+    .reveal > *:nth-child(n + 4) { animation: none; }
+    @keyframes reveal-up {
+      from { opacity: 0; transform: translateY(var(--reveal-distance)); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+
+  /* Cross-document view transitions (280ms) where supported. */
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: var(--duration-page);
+    animation-timing-function: var(--ease-craft);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Windows High Contrast / forced colors: keep boundaries visible. */
+@media (forced-colors: active) {
+  .btn { border: 1px solid ButtonText; }
+  .rule { border-top-color: CanvasText; }
+  :focus-visible { outline-color: Highlight; }
+  .stitch-draw, .decor { forced-color-adjust: auto; }
+}
+
+/* Reserve space for the mobile sticky contact bar so it never covers content. */
+@media (max-width: 1023.98px) {
+  :root { --sticky-bar-h: calc(64px + env(safe-area-inset-bottom)); }
+}

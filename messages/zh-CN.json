@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "siteName": "Milano Shoe Repair Service",
+    "home": {
+      "title": "Milano Shoe Repair Service — 帕萨迪纳修鞋店",
+      "description": "位于帕萨迪纳 728 E Green St 的社区修鞋工坊。致电 (626) 449-9905，聊聊如何修复您珍爱的鞋履与皮具。"
+    },
+    "services": {
+      "title": "维修服务 — 鞋履、皮具与箱包 | Milano，帕萨迪纳",
+      "description": "鞋靴、皮具、箱包与拉链：公开商户名录中有关 Milano Shoe Repair Service 的服务信息，以及致电时可以询问的问题。"
+    },
+    "service": {
+      "title": "{name}维修 — 帕萨迪纳 | Milano Shoe Repair Service",
+      "description": "{summary}欢迎致电 (626) 449-9905，或前往帕萨迪纳 728 E Green St。"
+    },
+    "about": {
+      "title": "匠心 — Milano Shoe Repair Service，帕萨迪纳",
+      "description": "为什么值得修复，以及 Milano Shoe Repair Service 如何对待顾客送来的鞋履与皮具。"
+    },
+    "visit": {
+      "title": "到店与联系 — Milano Shoe Repair Service，728 E Green St，帕萨迪纳",
+      "description": "Milano Shoe Repair Service 的地址、电话和路线。请致电 (626) 449-9905 确认当天营业时间。"
+    },
+    "privacy": {
+      "title": "隐私 — Milano Shoe Repair Service",
+      "description": "本网站收集与不收集哪些信息。"
+    },
+    "offline": {
+      "title": "离线 — Milano Shoe Repair Service"
+    },
+    "notFound": {
+      "title": "页面未找到 — Milano Shoe Repair Service"
+    },
+    "ogAlt": "Milano Shoe Repair Service，帕萨迪纳。美好之物，值得再续新生。"
+  },
+  "a11y": {
+    "skipLink": "跳到主要内容",
+    "mainNav": "主导航",
+    "footerNav": "页脚导航",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "menu": "菜单",
+    "breadcrumb": "页面路径",
+    "newTab": "（在新标签页中打开）",
+    "brandHome": "Milano Shoe Repair Service，首页",
+    "quickContact": "快速联系"
+  },
+  "lang": {
+    "button": "语言",
+    "menuLabel": "选择语言",
+    "current": "当前语言"
+  },
+  "topStrip": {
+    "location": "加利福尼亚州帕萨迪纳"
+  },
+  "nav": {
+    "home": "首页",
+    "services": "服务",
+    "craft": "匠心",
+    "visit": "到店",
+    "privacy": "隐私"
+  },
+  "cta": {
+    "call": "致电工坊",
+    "callShort": "致电",
+    "directions": "获取路线",
+    "directionsShort": "路线",
+    "ask": "咨询维修",
+    "explore": "查看服务",
+    "viewService": "了解{name}"
+  },
+  "hero": {
+    "eyebrow": "帕萨迪纳 / 加利福尼亚",
+    "title": "美好之物，值得再续新生。",
+    "lead": "用心修复，匠艺长存。让您珍爱的鞋履与皮具焕然一新。",
+    "note": "East Green Street 上的一家社区维修工坊。"
+  },
+  "servicesIndex": {
+    "eyebrow": "服务",
+    "title": "工坊的维修范围",
+    "intro": "修鞋是这家店的核心业务。公开商户名录还提到靴子、皮具、箱包、拉链和染色。每件物品情况不同，请先致电确认能否接修。",
+    "listedNote": "见于公开名录，请致电确认。"
+  },
+  "services": {
+    "shoes-boots": {
+      "name": "鞋靴",
+      "summary": "修鞋是 Milano 的主要服务。公开名录还提到靴子和染色。",
+      "intro": "日常鞋、正装鞋，还有陪您走过很长路的靴子。直接带来，或先致电说明情况。",
+      "considerations": [
+        "说明磨损的位置：鞋跟、鞋底、鞋头还是接缝。",
+        "说明材质：光面皮、麂皮、织物或合成材料。",
+        "如果这双鞋有特殊意义或表面较为娇贵，请提前告知。"
+      ],
+      "bring": [
+        "请带上整双鞋，即使只有一只需要修理。",
+        "任何脱落的部件，例如鞋跟掌或脱落的饰件。",
+        "如有帮助，可写下您希望处理的内容。"
+      ]
+    },
+    "leather-goods": {
+      "name": "皮具",
+      "summary": "公开名录提到手袋、公文包以及皮革和麂皮修改。",
+      "intro": "每天背的包，陪您出席每场会议的公文包。描述一下物品，问问工坊能做些什么。",
+      "considerations": [
+        "说明材质（皮革或麂皮）以及内衬。",
+        "指出开线、边缘磨损、肩带、提手或五金件的问题。",
+        "送来之前请清空口袋和隔层。"
+      ],
+      "bring": [
+        "清空后的物品本身。",
+        "任何脱落的肩带、扣件或五金件。",
+        "如需对比颜色或质感，可带上相配的物品。"
+      ]
+    },
+    "luggage-zippers": {
+      "name": "箱包与拉链",
+      "summary": "公开名录提到箱包维修和拉链维修。",
+      "intro": "拉链总在最不巧的时候坏掉。把物品带来，或先致电问问工坊能否接修。",
+      "considerations": [
+        "说明问题出在拉头、拉链头滑块、链牙还是布带上。",
+        "如果行李箱仍在厂家保修期内，不妨先确认保修。",
+        "如提前致电，请说明物品的大小。"
+      ],
+      "bring": [
+        "物品本身；拉链问题当面看最清楚。",
+        "保留下来的损坏拉头或零件。"
+      ]
+    },
+    "care-finishing": {
+      "name": "护理与修饰",
+      "summary": "建议类别，尚未经店主确认。",
+      "intro": "",
+      "considerations": [],
+      "bring": []
+    },
+    "items": {
+      "shoeRepair": "修鞋",
+      "boots": "靴子",
+      "dyeing": "染色",
+      "handbags": "手袋",
+      "briefcases": "公文包",
+      "leatherSuede": "皮革与麂皮修改",
+      "luggage": "箱包",
+      "zippers": "拉链维修",
+      "soleHeel": "鞋底与鞋跟",
+      "conditioning": "养护与抛光"
+    },
+    "status": {
+      "corroborated": "主要服务",
+      "listed": "见于公开名录，请致电确认",
+      "proposed": "建议"
+    }
+  },
+  "serviceDetail": {
+    "eyebrow": "服务 {number}",
+    "scopeTitle": "公开名录中提到的项目",
+    "scopeNote": "以下内容来自公开商户名录。服务范围可能变动，出发前请先电话确认。",
+    "considerTitle": "可以说明的情况",
+    "bringTitle": "需要带什么",
+    "faqTitle": "关于联系工坊的常见问题",
+    "noPricing": "本网站不公布价格或完工时间，请直接向工坊咨询。",
+    "otherServices": "其他服务",
+    "faq": [
+      {
+        "q": "可以电话报价吗？",
+        "a": "费用取决于物品和维修内容。请致电询问工坊如何估价；有些维修需要当面查看。"
+      },
+      {
+        "q": "维修需要多长时间？",
+        "a": "时间因物品和工坊的排期而异。送修时可以直接询问。"
+      },
+      {
+        "q": "需要预约吗？",
+        "a": "请提前致电确认营业时间，并问问什么时候送来最合适。"
+      }
+    ]
+  },
+  "selector": {
+    "eyebrow": "维修指南",
+    "title": "哪里需要修？",
+    "intro": "选择您的物品和您注意到的问题，我们会列出几个值得在致电或到店时询问的问题。",
+    "itemLegend": "您的物品",
+    "issueLegend": "您注意到的问题",
+    "items": {
+      "shoes": "鞋子",
+      "boots": "靴子",
+      "handbag": "手袋",
+      "briefcase": "公文包",
+      "luggage": "箱包",
+      "other": "其他物品"
+    },
+    "issues": {
+      "soles": "鞋底或鞋跟磨损",
+      "stitching": "开线或接缝松脱",
+      "zipper": "拉链故障",
+      "color": "刮痕、褪色或颜色问题",
+      "hardware": "肩带、提手或五金件",
+      "unsure": "不确定"
+    },
+    "resultTitle": "可以向工坊询问的问题",
+    "placeholder": "选择物品和问题后，即可看到建议询问的问题。",
+    "disclaimer": "本指南不提供诊断、报价或维修承诺。只有工坊在看过物品后，才能告诉您可行的方案。",
+    "related": "相关服务：{name}",
+    "questions": {
+      "issue": {
+        "soles": "鞋底或鞋跟是已经磨穿，还是只是磨薄了？问问哪种方案适合您这双鞋的结构。",
+        "stitching": "问问接缝或缝线能否修补，以及能否与原样相近。",
+        "zipper": "问问拉链是需要更换拉头或滑块，还是整条更换。",
+        "zipperItem": "说明拉链在什么物品上。靴子、包和外套的拉链处理方式可能不同。",
+        "color": "问问刮痕、褪色或颜色问题可以怎么处理。名录中提到染色，请确认是否适用于您的材质。",
+        "hardware": "问问肩带、提手、扣件或其他五金件能否修理或更换。",
+        "unsure": "描述您注意到的情况，并请工坊在看过之后给出建议。"
+      },
+      "item": {
+        "other": "出发前先问问工坊是否接修这类物品。"
+      },
+      "general": {
+        "bring": "问问需要一并带来什么：脱落的零件，或整双鞋。",
+        "timing": "留下物品前，先问清时间安排。",
+        "cost": "问问工坊如何估算费用。"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "流程",
+    "title": "从旧物到珍藏",
+    "note": "建议的开始方式。具体流程请以工坊确认为准。",
+    "steps": [
+      {
+        "title": "带来，或先致电",
+        "body": "把物品带到 728 E Green St，或先致电描述情况。"
+      },
+      {
+        "title": "沟通可行方案",
+        "body": "与工坊商量可以怎么修，包括时间和费用。"
+      },
+      {
+        "title": "约定取件",
+        "body": "约好什么时候来取回物品。"
+      }
+    ]
+  },
+  "band": {
+    "title": "值得留下？聊一聊。",
+    "body": "打个电话，是了解您的鞋子、手袋或箱包能否修复的最简单方式。"
+  },
+  "visit": {
+    "eyebrow": "到店",
+    "title": "到访工坊",
+    "address": "地址",
+    "phone": "电话",
+    "hours": "营业时间",
+    "hoursUnconfirmed": "请致电确认当天营业时间",
+    "hoursNote": "各公开名录列出的营业时间不一致，在工坊确认之前我们暂不显示。各名录均显示周日休息。",
+    "hoursVerified": "工坊于 {date} 确认",
+    "closed": "休息",
+    "days": {
+      "mo": "星期一",
+      "tu": "星期二",
+      "we": "星期三",
+      "th": "星期四",
+      "fr": "星期五",
+      "sa": "星期六",
+      "su": "星期日"
+    },
+    "yelp": "Milano 的 Yelp 页面",
+    "mapNote": "路线将在 Google 地图中打开。"
+  },
+  "visitPage": {
+    "title": "到店与联系",
+    "intro": "Milano Shoe Repair Service 位于帕萨迪纳 East Green Street。联系工坊最快的方式是打电话。",
+    "beforeTitle": "出发之前",
+    "before": [
+      "先致电确认工坊是否营业。",
+      "带上物品本身以及任何脱落的零件。",
+      "送修时问清时间和取件安排。"
+    ],
+    "noEmail": "工坊没有公开电子邮箱，请致电联系。"
+  },
+  "about": {
+    "eyebrow": "匠心",
+    "title": "珍藏的艺术。",
+    "lead": "好的鞋履与皮具，生来就是为了穿用，也为了长久珍藏。修复，让它们继续陪伴您。",
+    "values": [
+      {
+        "title": "先修，再说换",
+        "body": "磨损的鞋跟、失灵的拉链，不必成为心爱之物的终点。修复是重新购买之外更用心的选择。"
+      },
+      {
+        "title": "说话实在",
+        "body": "没有术语，也没有压力。带上物品，说说您注意到的问题，一起看看能怎么做。"
+      },
+      {
+        "title": "社区里的工坊",
+        "body": "Milano 是位于帕萨迪纳 728 E Green St 的本地维修店，为街坊邻里、通勤上班族，以及每一位想挽救心爱鞋履的人服务。"
+      }
+    ],
+    "closing": "想知道能否修复，最好的办法就是打个电话或来店看看。"
+  },
+  "privacy": {
+    "title": "隐私",
+    "updated": "最后更新：{date}",
+    "sections": [
+      {
+        "title": "本网站收集的信息",
+        "body": "本网站没有表单、账户或电子报，也不会索取您的姓名、电子邮箱或照片。不使用广告或分析追踪工具。"
+      },
+      {
+        "title": "语言偏好 Cookie",
+        "body": "当您选择语言时，网站会保存一个 Cookie（NEXT_LOCALE），以便下次显示相同的语言。它只包含语言代码，一年后过期。"
+      },
+      {
+        "title": "离线副本",
+        "body": "如果您的浏览器支持，网站会在您的设备上保存页面和联系信息的副本，以便离线时也能查看。您可以在浏览器的网站设置中清除。"
+      },
+      {
+        "title": "服务器日志",
+        "body": "与大多数网站一样，托管服务商可能会出于安全和稳定性目的保留标准技术日志（例如 IP 地址、浏览器类型和所访问的页面）。"
+      },
+      {
+        "title": "外部服务链接",
+        "body": "致电工坊会通过您的电信运营商。路线链接会打开 Google 地图，评价链接会打开 Yelp；这些服务有各自的隐私政策。"
+      },
+      {
+        "title": "疑问",
+        "body": "如对本网站有任何疑问，请致电工坊：(626) 449-9905。"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "用心修复，匠艺长存。",
+    "contact": "联系",
+    "explore": "浏览",
+    "elsewhere": "其他平台",
+    "language": "语言",
+    "concept": "网站设计提案。品牌形象、文案与译文尚待店主批准。",
+    "rights": "© {year} Milano Shoe Repair Service"
+  },
+  "offline": {
+    "eyebrow": "离线",
+    "title": "您目前处于离线状态。",
+    "body": "没有网络连接，此页面无法加载。工坊的联系信息已保存在您的设备上：",
+    "callNote": "打电话使用的是您的手机网络，可能仍然可用。",
+    "directionsNote": "查看路线需要网络连接。",
+    "retry": "重试"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "找不到该页面。",
+    "body": "链接可能已过期或输入有误。以下页面或许有帮助："
+  },
+  "error": {
+    "title": "出了点问题。",
+    "body": "请重试。如果问题持续出现，请直接致电工坊。",
+    "retry": "重试"
+  },
+  "gallery": {
+    "eyebrow": "修复前后",
+    "title": "真实的修复案例，经许可分享",
+    "before": "修复前",
+    "after": "修复后",
+    "slider": "对比：拖动或使用方向键查看修复前后",
+    "showSideBySide": "并排显示",
+    "showSlider": "显示对比滑块"
+  },
+  "pwa": {
+    "update": "本网站有新版本可用。",
+    "reload": "刷新"
+  }
+}

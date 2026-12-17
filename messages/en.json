@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "siteName": "Milano Shoe Repair Service",
+    "home": {
+      "title": "Milano Shoe Repair Service — Shoe Repair in Pasadena, CA",
+      "description": "Neighborhood shoe repair at 728 E Green St, Pasadena. Call the workshop at (626) 449-9905 to talk through repairs for the shoes and leather goods you love."
+    },
+    "services": {
+      "title": "Repair Services — Shoes, Leather Goods & Luggage | Milano, Pasadena",
+      "description": "Shoes and boots, leather goods, luggage and zippers: what public listings show Milano Shoe Repair Service works on, and what to ask when you call."
+    },
+    "service": {
+      "title": "{name}: Repair in Pasadena | Milano Shoe Repair Service",
+      "description": "{summary} Call (626) 449-9905 or visit 728 E Green St, Pasadena."
+    },
+    "about": {
+      "title": "The Craft — Milano Shoe Repair Service, Pasadena",
+      "description": "Why repair is worth it, and how Milano Shoe Repair Service approaches the shoes and leather goods people bring in."
+    },
+    "visit": {
+      "title": "Visit & Contact — Milano Shoe Repair Service, 728 E Green St, Pasadena",
+      "description": "Address, phone and directions for Milano Shoe Repair Service in Pasadena. Call (626) 449-9905 to confirm today's hours."
+    },
+    "privacy": {
+      "title": "Privacy — Milano Shoe Repair Service",
+      "description": "What this website does and does not collect."
+    },
+    "offline": {
+      "title": "Offline — Milano Shoe Repair Service"
+    },
+    "notFound": {
+      "title": "Page not found — Milano Shoe Repair Service"
+    },
+    "ogAlt": "Milano Shoe Repair Service, Pasadena. Beautiful things deserve a second life."
+  },
+  "a11y": {
+    "skipLink": "Skip to main content",
+    "mainNav": "Main",
+    "footerNav": "Footer",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "breadcrumb": "Breadcrumb",
+    "newTab": "(opens in a new tab)",
+    "brandHome": "Milano Shoe Repair Service, home",
+    "quickContact": "Quick contact"
+  },
+  "lang": {
+    "button": "Language",
+    "menuLabel": "Choose a language",
+    "current": "current language"
+  },
+  "topStrip": {
+    "location": "Pasadena, California"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "craft": "Craft",
+    "visit": "Visit",
+    "privacy": "Privacy"
+  },
+  "cta": {
+    "call": "Call the workshop",
+    "callShort": "Call",
+    "directions": "Get directions",
+    "directionsShort": "Directions",
+    "ask": "Ask about a repair",
+    "explore": "Explore services",
+    "viewService": "About {name}"
+  },
+  "hero": {
+    "eyebrow": "Pasadena / California",
+    "title": "Beautiful things deserve a second life.",
+    "lead": "Thoughtful repairs. Timeless craftsmanship. Renew the shoes and leather goods you love.",
+    "note": "A neighborhood repair workshop on East Green Street."
+  },
+  "servicesIndex": {
+    "eyebrow": "Services",
+    "title": "What the workshop works on",
+    "intro": "Shoe repair is the heart of the shop. Public listings also mention boots, leather goods, luggage, zippers and dyeing. Every item is different, so call to confirm the shop can take yours.",
+    "listedNote": "Listed publicly. Call to confirm."
+  },
+  "services": {
+    "shoes-boots": {
+      "name": "Shoes & boots",
+      "summary": "Shoe repair is Milano's primary service. Public listings also mention boots and dyeing.",
+      "intro": "Everyday shoes, dress shoes and boots that have carried you a long way. Bring them in, or call first to describe what's going on.",
+      "considerations": [
+        "Note where the wear shows: heels, soles, toes or seams.",
+        "Mention the material: smooth leather, suede, fabric or synthetic.",
+        "If a pair has sentimental value or a delicate finish, say so up front."
+      ],
+      "bring": [
+        "Both shoes of the pair, even if only one needs attention.",
+        "Any loose parts, such as a heel tip or a detached piece of trim.",
+        "A note of what you'd like done, if it helps."
+      ]
+    },
+    "leather-goods": {
+      "name": "Leather goods",
+      "summary": "Public listings mention handbags, briefcases and leather and suede alterations.",
+      "intro": "The bag you carry every day, the briefcase that's been to every meeting. Describe the item and ask what the shop can do.",
+      "considerations": [
+        "Describe the material (leather or suede) and the lining.",
+        "Point out loose stitching, worn edges, straps, handles or hardware.",
+        "Empty pockets and compartments before you bring it in."
+      ],
+      "bring": [
+        "The item itself, emptied.",
+        "Any detached straps, buckles or hardware.",
+        "Matching items, if you'd like a finish compared."
+      ]
+    },
+    "luggage-zippers": {
+      "name": "Luggage & zippers",
+      "summary": "Public listings mention luggage and zipper repair.",
+      "intro": "Zippers fail at the worst moments. Bring the piece in, or call to ask whether the shop can take it on.",
+      "considerations": [
+        "Note whether the problem is the pull, the slider, the teeth or the fabric tape.",
+        "If your luggage has a manufacturer's warranty, you may want to check that first.",
+        "Mention the size of the piece if you're calling ahead."
+      ],
+      "bring": [
+        "The item itself; zippers are easiest to discuss in hand.",
+        "Any broken pulls or pieces you still have."
+      ]
+    },
+    "care-finishing": {
+      "name": "Care & finishing",
+      "summary": "Proposed category, not yet confirmed by the owner.",
+      "intro": "",
+      "considerations": [],
+      "bring": []
+    },
+    "items": {
+      "shoeRepair": "Shoe repair",
+      "boots": "Boots",
+      "dyeing": "Dyeing",
+      "handbags": "Handbags",
+      "briefcases": "Briefcases",
+      "leatherSuede": "Leather & suede alterations",
+      "luggage": "Luggage",
+      "zippers": "Zipper repair",
+      "soleHeel": "Soles & heels",
+      "conditioning": "Conditioning & polishing"
+    },
+    "status": {
+      "corroborated": "Primary service",
+      "listed": "Listed publicly. Call to confirm",
+      "proposed": "Proposed"
+    }
+  },
+  "serviceDetail": {
+    "eyebrow": "Service {number}",
+    "scopeTitle": "What public listings mention",
+    "scopeNote": "These come from public directory listings. Scope can change, so please confirm by phone before you make a trip.",
+    "considerTitle": "Things to mention",
+    "bringTitle": "What to bring",
+    "faqTitle": "Questions about contacting the shop",
+    "noPricing": "This site does not publish prices or turnaround times. The shop will advise you directly.",
+    "otherServices": "Other services",
+    "faq": [
+      {
+        "q": "Can I get a price over the phone?",
+        "a": "Cost depends on the item and the work. Call to ask how the shop handles estimates; some repairs need to be seen in person."
+      },
+      {
+        "q": "How long will a repair take?",
+        "a": "Timing varies with the item and the workshop's schedule. Ask when you drop off your item."
+      },
+      {
+        "q": "Do I need an appointment?",
+        "a": "Call ahead to confirm hours and ask whether there's a best time to bring your item in."
+      }
+    ]
+  },
+  "selector": {
+    "eyebrow": "Repair guide",
+    "title": "What needs attention?",
+    "intro": "Choose your item and what you've noticed. You'll get a few questions worth asking when you call or visit.",
+    "itemLegend": "Your item",
+    "issueLegend": "What you've noticed",
+    "items": {
+      "shoes": "Shoes",
+      "boots": "Boots",
+      "handbag": "Handbag",
+      "briefcase": "Briefcase",
+      "luggage": "Luggage",
+      "other": "Something else"
+    },
+    "issues": {
+      "soles": "Worn soles or heels",
+      "stitching": "Loose stitching or seams",
+      "zipper": "Zipper trouble",
+      "color": "Scuffs, fading or color",
+      "hardware": "Straps, handles or hardware",
+      "unsure": "Not sure"
+    },
+    "resultTitle": "Questions to ask the shop",
+    "placeholder": "Choose an item and an issue to see suggested questions.",
+    "disclaimer": "This guide doesn't diagnose, quote or promise a repair. Only the shop can tell you what's possible once they've seen the item.",
+    "related": "Related service: {name}",
+    "questions": {
+      "issue": {
+        "soles": "Is the sole or heel worn through, or just worn down? Ask what options suit your shoe's construction.",
+        "stitching": "Ask whether the seam or stitching can be repaired, and how closely it can match the original.",
+        "zipper": "Ask whether the zipper needs a new pull or slider, or a full replacement.",
+        "zipperItem": "Mention what the zipper is on. Work on a boot, bag or jacket can differ.",
+        "color": "Ask what can be done about scuffs, fading or color. Listings mention dyeing; confirm it's offered for your material.",
+        "hardware": "Ask whether straps, handles, buckles or other hardware can be repaired or replaced.",
+        "unsure": "Describe what you've noticed and ask what the shop would suggest after seeing it."
+      },
+      "item": {
+        "other": "Ask whether the shop takes on this kind of item before you make the trip."
+      },
+      "general": {
+        "bring": "Ask what to bring along: loose parts, or both shoes of a pair.",
+        "timing": "Ask about timing before you leave the item.",
+        "cost": "Ask how the shop gives cost estimates."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "From worn to worth keeping",
+    "note": "A suggested way to start. The shop will confirm how it handles each repair.",
+    "steps": [
+      {
+        "title": "Bring it in, or call",
+        "body": "Bring your item to 728 E Green St, or call first to describe it."
+      },
+      {
+        "title": "Talk through the options",
+        "body": "Discuss what's possible with the shop, including timing and cost."
+      },
+      {
+        "title": "Arrange pickup",
+        "body": "Agree on when to collect your item."
+      }
+    ]
+  },
+  "band": {
+    "title": "Worth keeping? Let's talk.",
+    "body": "A quick call is the easiest way to find out what's possible for your shoes, bag or luggage."
+  },
+  "visit": {
+    "eyebrow": "Visit",
+    "title": "Visit the workshop",
+    "address": "Address",
+    "phone": "Phone",
+    "hours": "Hours",
+    "hoursUnconfirmed": "Call to confirm today's hours",
+    "hoursNote": "Public listings disagree on opening hours, so we're not showing a schedule until the shop confirms it. Listings agree the shop is closed on Sundays.",
+    "hoursVerified": "Confirmed by the shop on {date}",
+    "closed": "Closed",
+    "days": {
+      "mo": "Monday",
+      "tu": "Tuesday",
+      "we": "Wednesday",
+      "th": "Thursday",
+      "fr": "Friday",
+      "sa": "Saturday",
+      "su": "Sunday"
+    },
+    "yelp": "Milano on Yelp",
+    "mapNote": "Directions open in Google Maps."
+  },
+  "visitPage": {
+    "title": "Visit & contact",
+    "intro": "Milano Shoe Repair Service is on East Green Street in Pasadena. The quickest way to reach the shop is by phone.",
+    "beforeTitle": "Before you go",
+    "before": [
+      "Call to confirm the shop is open.",
+      "Bring the item itself, plus any loose parts.",
+      "Ask about timing and pickup when you drop it off."
+    ],
+    "noEmail": "The shop does not list an email address publicly. Please call."
+  },
+  "about": {
+    "eyebrow": "The craft",
+    "title": "The art of keeping.",
+    "lead": "Good shoes and leather goods are made to be worn, and made to be kept. Repair is how they stay with you.",
+    "values": [
+      {
+        "title": "Repair before replace",
+        "body": "A worn heel or a failing zipper doesn't have to be the end of something you love. Repair is a thoughtful alternative to starting over."
+      },
+      {
+        "title": "Plain talk",
+        "body": "No jargon and no pressure. Bring in your item, describe what you've noticed, and talk through what's possible."
+      },
+      {
+        "title": "A neighborhood workshop",
+        "body": "Milano is a local repair shop at 728 E Green St, Pasadena, for neighbors, commuters and anyone with a pair worth saving."
+      }
+    ],
+    "closing": "The best way to find out what's possible is to call or stop by."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "updated": "Last updated {date}",
+    "sections": [
+      {
+        "title": "What this site collects",
+        "body": "This website has no forms, accounts or newsletter, and does not ask for your name, email or photos. It does not use advertising or analytics trackers."
+      },
+      {
+        "title": "Language preference cookie",
+        "body": "When you choose a language, the site stores one cookie (NEXT_LOCALE) so it can show the same language next time. It holds only the language code and expires after one year."
+      },
+      {
+        "title": "Offline copy",
+        "body": "If your browser supports it, the site saves a copy of its pages and contact details on your device so they work without a connection. You can clear this in your browser's site settings."
+      },
+      {
+        "title": "Server logs",
+        "body": "Like most websites, the hosting provider may keep standard technical logs (such as IP address, browser type and the page requested) for security and reliability."
+      },
+      {
+        "title": "Links to other services",
+        "body": "Calling the shop uses your phone carrier. Directions open Google Maps, and the review link opens Yelp; those services have their own privacy policies."
+      },
+      {
+        "title": "Questions",
+        "body": "For questions about this site, call the shop at (626) 449-9905."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Thoughtful repairs. Timeless craftsmanship.",
+    "contact": "Contact",
+    "explore": "Explore",
+    "elsewhere": "Elsewhere",
+    "language": "Language",
+    "concept": "Proposed website concept. Brand identity, copy and translations await the owner's approval.",
+    "rights": "© {year} Milano Shoe Repair Service"
+  },
+  "offline": {
+    "eyebrow": "Offline",
+    "title": "You're offline right now.",
+    "body": "This page couldn't load without a connection. The shop's contact details are saved on your device:",
+    "callNote": "Calling uses your phone, so it may still work.",
+    "directionsNote": "Directions need an internet connection.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "We couldn't find that page.",
+    "body": "The link may be old or mistyped. These pages might help:"
+  },
+  "error": {
+    "title": "Something went wrong.",
+    "body": "Please try again. If it keeps happening, call the shop directly.",
+    "retry": "Try again"
+  },
+  "gallery": {
+    "eyebrow": "Before & after",
+    "title": "Real repairs, shared with permission",
+    "before": "Before",
+    "after": "After",
+    "slider": "Comparison: drag or use arrow keys to reveal the before and after images",
+    "showSideBySide": "Show side by side",
+    "showSlider": "Show comparison slider"
+  },
+  "pwa": {
+    "update": "A new version of this site is ready.",
+    "reload": "Refresh"
+  }
+}
